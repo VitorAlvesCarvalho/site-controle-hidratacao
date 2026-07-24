@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Controle de Hidratação</title>
+    <link rel="preconnect" href="https://www.gstatic.com" />
+    <link rel="stylesheet" href="css/style.css?v=20260724-2" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="screen dashboard-screen" aria-live="polite">
+        <header class="topbar app-header">
+          <div class="brand-lockup">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img">
+                <path d="M12 2.75C9.02 6.4 5.5 10.58 5.5 14.12a6.5 6.5 0 0 0 13 0C18.5 10.58 14.98 6.4 12 2.75Z" />
+                <path d="M9.3 14.45c0 1.5 1.18 2.72 2.7 2.72" />
+              </svg>
+            </span>
+            <div>
+              <p class="eyebrow">Controle de Hidratação</p>
+              <h1>Seu ritmo diário</h1>
+              <span class="session-line">Sessão de <strong id="current-user-name">...</strong></span>
+            </div>
+          </div>
+          <button class="button ghost" id="logout-button" type="button">Sair</button>
+        </header>
+
+        <div class="status-banner hidden" id="status-banner" role="status"></div>
+
+        <section class="overview-grid">
+          <article class="hero-summary">
+            <div class="period-copy">
+            <p class="eyebrow" id="period-label">Hoje</p>
+            <h2 id="period-title">Carregando seus dados...</h2>
+              <p id="period-description">Acompanhe o consumo atual e registre novas garrafas com poucos toques.</p>
+          </div>
+          </article>
+
+          <aside class="insight-panel" id="summary-stats" aria-label="Resumo do período"></aside>
+        </section>
+
+        <section class="duo-section" aria-label="Consumo dos usuários">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Consumo individual</p>
+              <h2>Progresso lado a lado</h2>
+            </div>
+          </div>
+          <section class="people-grid" id="people-grid"></section>
+        </section>
+
+        <section class="history-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Histórico</p>
+              <h2>Consultar consumo</h2>
+            </div>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Tipo de consulta">
+            <button class="tab active" type="button" data-view="today">Hoje</button>
+            <button class="tab" type="button" data-view="day">Dia</button>
+            <button class="tab" type="button" data-view="month">Mês</button>
+            <button class="tab" type="button" data-view="total">Total geral</button>
+          </div>
+
+          <form class="filter-form hidden" id="day-form">
+            <label for="day-input">Selecione uma data</label>
+            <div class="form-row">
+              <input id="day-input" name="date" type="date" />
+              <button class="button primary" type="submit">Consultar</button>
+            </div>
+          </form>
+
+          <form class="filter-form hidden" id="month-form">
+            <label for="month-input">Selecione o mês</label>
+            <div class="form-row">
+              <input id="month-input" name="month" type="month" />
+              <button class="button primary" type="submit">Consultar</button>
+            </div>
+          </form>
+
+          <div class="daily-breakdown hidden" id="daily-breakdown">
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">Evolução</p>
+                <h2>Resumo por dia</h2>
+              </div>
+            </div>
+            <div class="breakdown-list" id="breakdown-list"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="js/app.js?v=20260724-2"></script>
+  </body>
+</html>

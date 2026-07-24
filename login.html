@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrar | Controle de Hidratação</title>
+    <link rel="preconnect" href="https://www.gstatic.com" />
+    <link rel="stylesheet" href="css/style.css?v=20260724-2" />
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="auth-card">
+        <div class="auth-visual" aria-hidden="true">
+          <span class="brand-mark large">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 2.75C9.02 6.4 5.5 10.58 5.5 14.12a6.5 6.5 0 0 0 13 0C18.5 10.58 14.98 6.4 12 2.75Z" />
+              <path d="M9.3 14.45c0 1.5 1.18 2.72 2.7 2.72" />
+            </svg>
+          </span>
+          <div class="visual-orbit"></div>
+        </div>
+
+        <div class="auth-content">
+          <h1>Controle de Hidratação</h1>
+
+        <form id="login-form" class="login-form">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+
+          <label for="password">Senha</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required />
+
+          <button class="button primary full" id="login-button" type="submit">Entrar</button>
+        </form>
+
+        <div class="status-banner hidden" id="login-status" role="alert"></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="js/login.js?v=20260724-2"></script>
+  </body>
+</html>
